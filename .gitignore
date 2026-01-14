@@ -1,0 +1,12 @@
+.env
+node_modules/
+.vscode/
+dist/
+
+# Personal File For running scripts
+finalData.json
+myTest.js
+myTest.ts
+Party.js
+seed.js
+seed.ts
